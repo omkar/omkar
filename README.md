@@ -14,7 +14,7 @@ A college-planning platform for families, which I build and run as a one-person 
 - **Secure delivery.** Least-privilege token permissions on every workflow, environment-scoped secrets, read-only keys for test runs, production releases only from `main`, frozen lockfiles and weekly OSV vulnerability scans.
 - **Operations.** A daily heartbeat checks pipeline and data freshness. Failed runs open one tracking issue that closes itself after a clean rerun, and a retention job prunes old releases.
 
-13 GitHub Actions workflows · 65 schema migrations · 386 test files · 30+ specs and runbooks
+Over 800 registered users so far, plus many more who use it without an account.
 
 [calculatedpath.com](https://calculatedpath.com)
 
