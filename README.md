@@ -8,7 +8,7 @@ Software architect and engineering manager. Led software teams at NASA JPL for t
 
 College-planning platform for families: course planning and admission GPA tools.
 
-<a href="media/calculatedpath-walkthrough.mp4"><img src="media/calculatedpath-walkthrough.webp" width="700" alt="CalculatedPath walkthrough: a four-year course plan with a course added from the school's approved list, the student's GPA against admitted ranges at UC campuses, an activity in UC and Common App formats, and a college's billed cost for the year"></a>
+<a href="https://github.com/user-attachments/assets/4eea9e3b-03ad-49f2-8cbc-dce286ff9628"><img src="media/calculatedpath-walkthrough.webp" width="700" alt="CalculatedPath walkthrough: a four-year course plan with a course added from the school's approved list, the student's GPA against admitted ranges at UC campuses, an activity in UC and Common App formats, and a college's billed cost for the year"></a>
 
 - 800+ registered users, about 10,000 visitors a month
 - Built and run solo: product, architecture, code and operations
@@ -22,7 +22,7 @@ College-planning platform for families: course planning and admission GPA tools.
 
 Reads lab report PDFs and tracks every result over time, flagging values outside the reference range.
 
-<a href="https://github.com/omkar/labtracker/blob/main/docs/media/walkthrough.mp4"><img src="https://raw.githubusercontent.com/omkar/labtracker/main/docs/media/walkthrough.webp" width="700" alt="LabTracker walkthrough: the results grid, a trend chart, and a scanned report checked line by line before saving"></a>
+<a href="https://github.com/user-attachments/assets/879a6ddc-6765-4b9e-85e5-02668fd03b42"><img src="https://raw.githubusercontent.com/omkar/labtracker/main/docs/media/walkthrough.webp" width="700" alt="LabTracker walkthrough: the results grid, a trend chart, and a scanned report checked line by line before saving"></a>
 
 - Rule-based parser for each lab's layout, with OCR for scanned reports
 - 810 tests; CI enforces 90% coverage and keeps personal data out of the repo
@@ -34,7 +34,7 @@ Reads lab report PDFs and tracks every result over time, flagging values outside
 
 Keeps a list of prescriptions, over-the-counter medicines and supplements, and prints a one-page summary for the clinician.
 
-<a href="https://github.com/omkar/medtracker/blob/main/docs/media/walkthrough.mp4"><img src="https://raw.githubusercontent.com/omkar/medtracker/main/docs/media/walkthrough.webp" width="700" alt="MedTracker walkthrough: adding a prescription and a supplement, checking a label against the bottle, and the printable summary sheet"></a>
+<a href="https://github.com/user-attachments/assets/0432ca28-b562-472f-8d81-6cc71bd2434b"><img src="https://raw.githubusercontent.com/omkar/medtracker/main/docs/media/walkthrough.webp" width="700" alt="MedTracker walkthrough: adding a prescription and a supplement, checking a label against the bottle, and the printable summary sheet"></a>
 
 - Search by name or barcode against NLM, FDA and NIH data
 - Reads supplement label photos with Claude
