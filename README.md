@@ -6,7 +6,7 @@ Software architect focused on CI/CD, DevSecOps and platform engineering. Twelve 
 
 ### CalculatedPath
 
-A college-planning platform for families, which I build and run as a one-person platform team. It has over 800 registered users, plus many more who use it without an account. Next.js, TypeScript, PostgreSQL. The code is private, so this is how it is built and shipped.
+A college-planning platform for families, which I build and run as a one-person platform team. It has over 800 registered users and about 10,000 visitors a month. Next.js, TypeScript, PostgreSQL. The code is private, so this is how it is built and shipped.
 
 - **Pull-request gates.** Every change runs lint, typecheck, unit, database and Playwright end-to-end tests, plus dead-code checks, before it can merge. About 3,170 commits and 723 pull requests have gone through these gates.
 - **Isolated environments.** Each change gets its own git worktree and its own Neon database branch, so tests never share data.
