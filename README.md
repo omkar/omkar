@@ -8,6 +8,8 @@ Software architect and engineering manager. Led software teams at NASA JPL for t
 
 College-planning platform for families: course planning and admission GPA tools.
 
+<a href="media/calculatedpath-walkthrough.mp4"><img src="media/calculatedpath-walkthrough.webp" width="700" alt="CalculatedPath walkthrough: a four-year course plan with a course added from the school's approved list, the student's GPA against admitted ranges at UC campuses, an activity in UC and Common App formats, and a college's billed cost for the year"></a>
+
 - 800+ registered users, about 10,000 visitors a month
 - Built and run solo: product, architecture, code and operations
 - 723 pull requests, each gated by lint, typecheck, unit, database and end-to-end tests
