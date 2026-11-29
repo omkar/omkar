@@ -36,6 +36,12 @@ A puzzle game for iPhone where you sort colored liquids between test tubes. Reac
 
 [App Store](https://apps.apple.com/us/app/chemistry-crush/id6756895697) · [chemistrycrush.com](https://chemistrycrush.com)
 
+### TalkIrvine
+
+An Irvine community forum that I have owned since 2012. It grew out of the Irvine Housing Blog, which I started in 2006.
+
+[talkirvine.com](https://www.talkirvine.com)
+
 ## Background
 
 - NASA Jet Propulsion Laboratory, Technical Group Supervisor (2013 – 2025): architecture review boards for multi-mission ground software and Deep Space Network upgrades
