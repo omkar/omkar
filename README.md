@@ -6,15 +6,13 @@ Software architect focused on CI/CD, DevSecOps and platform engineering. Twelve 
 
 ### CalculatedPath
 
-A college-planning platform for families, which I build and run as a one-person platform team. Next.js, TypeScript, PostgreSQL. The code is private, so this is how it is built and shipped.
+A college-planning platform for families, which I build and run as a one-person platform team. It has over 800 registered users, plus many more who use it without an account. Next.js, TypeScript, PostgreSQL. The code is private, so this is how it is built and shipped.
 
 - **Pull-request gates.** Every change runs lint, typecheck, unit, database and Playwright end-to-end tests, plus dead-code checks, before it can merge. About 3,170 commits and 723 pull requests have gone through these gates.
 - **Isolated environments.** Each change gets its own git worktree and its own Neon database branch, so tests never share data.
 - **Release automation for data.** Datasets ship as immutable, versioned artifacts in Cloudflare R2 behind per-environment pointers. Releases promote staging to production, support dry runs, verify by reading back what production serves, and roll back automatically. Fault injection in staging exercises the rollback path.
 - **Secure delivery.** Least-privilege token permissions on every workflow, environment-scoped secrets, read-only keys for test runs, production releases only from `main`, frozen lockfiles and weekly OSV vulnerability scans.
 - **Operations.** A daily heartbeat checks pipeline and data freshness. Failed runs open one tracking issue that closes itself after a clean rerun, and a retention job prunes old releases.
-
-Over 800 registered users so far, plus many more who use it without an account.
 
 [calculatedpath.com](https://calculatedpath.com)
 
