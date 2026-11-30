@@ -20,7 +20,7 @@ https://github.com/user-attachments/assets/4eea9e3b-03ad-49f2-8cbc-dce286ff9628
 
 ### LabTracker
 
-Reads lab report PDFs and tracks every result over time, flagging values outside the reference range.
+Reads health lab report PDFs and tracks every result over time, flagging values outside the reference range.
 
 https://github.com/user-attachments/assets/0432ca28-b562-472f-8d81-6cc71bd2434b
 
