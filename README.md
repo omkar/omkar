@@ -11,7 +11,7 @@ College-planning platform for families: course planning and admission GPA tools.
 https://github.com/user-attachments/assets/4eea9e3b-03ad-49f2-8cbc-dce286ff9628
 
 - 900+ registered users, about 10,000 visitors a month
-- Built and run solo: product, architecture, code and operations
+- Product, architecture, code and operations, end to end
 - 723 pull requests, each gated by lint, typecheck, unit, database and end-to-end tests
 - School course catalogs refresh daily; data ships as versioned releases with automatic rollback
 - Next.js, TypeScript, PostgreSQL (Neon), GitHub Actions, Cloudflare R2
