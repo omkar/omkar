@@ -10,7 +10,12 @@ College-planning platform for families: course planning and admission GPA tools.
 
 https://github.com/user-attachments/assets/4eea9e3b-03ad-49f2-8cbc-dce286ff9628
 
-- 900+ registered users, about 10,000 visitors a month
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.calculatedpath.com/signup-chart-dark.svg">
+  <img src="https://www.calculatedpath.com/signup-chart.svg" width="880" alt="Chart of new CalculatedPath accounts per day since March 2026, with today, yesterday, last 30 days and total">
+</picture>
+
+- 940+ registered users, about 10,000 visitors a month
 - Product, architecture, code and operations, end to end
 - 723 pull requests, each gated by lint, typecheck, unit, database and end-to-end tests
 - School course catalogs refresh daily; data ships as versioned releases with automatic rollback
