@@ -8,7 +8,7 @@ Software architect and engineering manager. Led software teams at NASA JPL for t
 
 College-planning platform for families: course planning and admission GPA tools.
 
-https://github.com/user-attachments/assets/306591f4-e68e-4b90-9db4-6b9d5cd481fa
+https://github.com/user-attachments/assets/f1de5a8b-dc27-483c-a2eb-f5fdaa319ff6
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://www.calculatedpath.com/signup-chart-dark.svg">
@@ -39,7 +39,7 @@ https://github.com/user-attachments/assets/d68d184b-d56c-4cab-877b-7951dcf9c441
 
 Keeps a list of prescriptions, over-the-counter medicines and supplements, and prints a one-page summary for the clinician.
 
-https://github.com/user-attachments/assets/f1de5a8b-dc27-483c-a2eb-f5fdaa319ff6
+https://github.com/user-attachments/assets/306591f4-e68e-4b90-9db4-6b9d5cd481fa
 
 - Search by name or barcode against NLM, FDA and NIH data
 - Reads supplement label photos with Claude
