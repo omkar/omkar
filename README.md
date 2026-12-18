@@ -8,7 +8,7 @@ Software architect and engineering manager. Led software teams at NASA JPL for t
 
 College-planning platform for families: course planning and admission GPA tools.
 
-https://github.com/user-attachments/assets/4eea9e3b-03ad-49f2-8cbc-dce286ff9628
+https://github.com/user-attachments/assets/81ab903a-16fa-4417-b160-028f033e1d00
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://www.calculatedpath.com/signup-chart-dark.svg">
@@ -27,7 +27,7 @@ https://github.com/user-attachments/assets/4eea9e3b-03ad-49f2-8cbc-dce286ff9628
 
 Reads health lab report PDFs and tracks every result over time, flagging values outside the reference range.
 
-https://github.com/user-attachments/assets/0432ca28-b562-472f-8d81-6cc71bd2434b
+https://github.com/user-attachments/assets/319722f6-5401-4244-ad49-27f3e75aa3d9
 
 - Rule-based parser for each lab's layout, with OCR for scanned reports
 - 810 tests; CI enforces 90% coverage and keeps personal data out of the repo
@@ -39,7 +39,7 @@ https://github.com/user-attachments/assets/0432ca28-b562-472f-8d81-6cc71bd2434b
 
 Keeps a list of prescriptions, over-the-counter medicines and supplements, and prints a one-page summary for the clinician.
 
-https://github.com/user-attachments/assets/879a6ddc-6765-4b9e-85e5-02668fd03b42
+https://github.com/user-attachments/assets/fbf0260b-7eb9-4206-8333-03c53d2ba22b
 
 - Search by name or barcode against NLM, FDA and NIH data
 - Reads supplement label photos with Claude
